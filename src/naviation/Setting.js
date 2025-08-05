@@ -4,7 +4,7 @@ import { Text, View } from "react-native";
 const Setting = () =>{
     return(
         <View style={{flex:1,justifyContent:'center',alignItems:'center'}}>
-            <Text>Setting</Text>
+            <Text>this is Setting screen</Text>
         </View>
     )
 }
